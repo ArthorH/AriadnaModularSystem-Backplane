@@ -1,4 +1,7 @@
 # Ariadna Modular System Backplane
+
+**Documentation and blog: [moducard.org](https://moducard.org)**
+
 ![IMG_0544](https://github.com/user-attachments/assets/28a86a41-45a0-46c3-a877-61f891d24307)
 ## Project Status: **Finished**  
 **Design** ✅ — **Fabrication** ✅ — **Assembly** ✅ — **Bringup** ✅ — **Testing** ✅  
